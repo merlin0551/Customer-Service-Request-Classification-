@@ -1,0 +1,3 @@
+experiment_name,train_data,model_name,learning_rate,epochs,batch_size,loss_function,sampling_strategy,weight_decay,warmup_ratio,label_smoothing,best_epoch,val_accuracy,val_top3_accuracy,val_macro_f1,val_weighted_f1,val_ece,val_mean_conf,runtime_sec
+exp1_unweighted_lr3e5,train_corrected_v2.csv,distilbert-base-uncased,3e-05,4,16,unweighted,standard,0.01,0.1,0.0,3,0.6305,0.8275,0.1511,0.5954,0.0781,0.6902,2324.2
+exp2_weighted_sqrt_orig,train.csv,distilbert-base-uncased,3e-05,5,16,weighted_sqrt,standard,0.01,0.1,0.0,5,0.6368,0.852,0.2421,0.6265,0.07,0.6825,4292.1

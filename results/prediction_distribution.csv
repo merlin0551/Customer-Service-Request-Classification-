@@ -1,0 +1,49 @@
+label,category,actual_count,predicted_count
+0,A mobile user does not log in,2,0
+1,Adding or modifying functionality in profile,9,19
+2,Bad data in BI,1,0
+3,Bad data in Cube,1,0
+4,Bulk data upload,61,69
+5,Can't log in to mobile app,2,1
+6,Complete interruption of service,2,4
+7,Configuration of new Report,18,33
+8,Configuration of new widget in viewer,1,0
+9,Consultation Review,7,0
+10,Creation of users for platform login,4,8
+11,Decreased platform performance,2,0
+12,Does not download report,2,0
+13,Does not load the system,2,1
+14,Does not load the viewer,3,0
+15,Does not search or filter in form,2,0
+16,Does not send the mobile application backup,2,0
+17,Does not transmit GPS,6,8
+18,Doesn't load a form,6,0
+19,Doubt in platform use,2,1
+20,Doubt in use of fields,1,0
+21,Equipment configuration (GPS),14,18
+22,Error appears in mobility when adding,2,0
+23,Error exporting report,17,13
+24,Exchange data for DB,267,250
+25,"Form does not save, does not edit and does not delete",15,17
+26,GPS Jumps (Uncalibrated),10,13
+27,GPS Review,6,0
+28,"Generate report, report, data requested by the client",2,0
+29,Implementation of module or new functionality,2,0
+30,Layers don't load in the viewer,2,3
+31,Missing data in a report,21,19
+32,Module or functionality training,3,0
+33,New field setup,2,0
+34,New requirement,249,257
+35,Not defined,85,105
+36,"Publishing services, layers",3,0
+37,Shape generation,2,0
+38,Slow viewfinder,1,1
+39,System audit,1,0
+40,They do not load the data correctly in the application,17,31
+41,Unable to enter a user,3,1
+42,Upload mobile application (app) to play store,1,2
+43,Viewer new layer settings,3,0
+44,Viewer widget not working properly,2,0
+45,Wrong calculation in form,36,26
+46,Wrong data in Viewer,10,15
+47,Wrong data in report,27,24

@@ -1,0 +1,31 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Large model weights & checkpoints (exceed GitHub 100MB limit)
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Raw & split datasets and per-ticket prediction logs (contain proprietary/PII text)
+data/*.csv
+data/*.xlsx
+results/test_predictions.csv
+results/validation_confidence_analysis.csv
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

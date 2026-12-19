@@ -1,0 +1,52 @@
+,precision,recall,f1-score,support
+A mobile user does not log in,0.0,0.0,0.0,2.0
+Adding or modifying functionality in profile,0.3157894736842105,0.6666666666666666,0.42857142857142855,9.0
+Bad data in BI,0.0,0.0,0.0,1.0
+Bad data in Cube,0.0,0.0,0.0,1.0
+Bulk data upload,0.7246376811594203,0.819672131147541,0.7692307692307693,61.0
+Can't log in to mobile app,1.0,0.5,0.6666666666666666,2.0
+Complete interruption of service,0.5,1.0,0.6666666666666666,2.0
+Configuration of new Report,0.3939393939393939,0.7222222222222222,0.5098039215686274,18.0
+Configuration of new widget in viewer,0.0,0.0,0.0,1.0
+Consultation Review,0.0,0.0,0.0,7.0
+Creation of users for platform login,0.25,0.5,0.3333333333333333,4.0
+Decreased platform performance,0.0,0.0,0.0,2.0
+Does not download report,0.0,0.0,0.0,2.0
+Does not load the system,0.0,0.0,0.0,2.0
+Does not load the viewer,0.0,0.0,0.0,3.0
+Does not search or filter in form,0.0,0.0,0.0,2.0
+Does not send the mobile application backup,0.0,0.0,0.0,2.0
+Does not transmit GPS,0.5,0.6666666666666666,0.5714285714285714,6.0
+Doesn't load a form,0.0,0.0,0.0,6.0
+Doubt in platform use,1.0,0.5,0.6666666666666666,2.0
+Doubt in use of fields,0.0,0.0,0.0,1.0
+Equipment configuration (GPS),0.5,0.6428571428571429,0.5625,14.0
+Error appears in mobility when adding,0.0,0.0,0.0,2.0
+Error exporting report,0.3076923076923077,0.23529411764705882,0.26666666666666666,17.0
+Exchange data for DB,0.792,0.7415730337078652,0.7659574468085106,267.0
+"Form does not save, does not edit and does not delete",0.5294117647058824,0.6,0.5625,15.0
+GPS Jumps (Uncalibrated),0.6923076923076923,0.9,0.782608695652174,10.0
+GPS Review,0.0,0.0,0.0,6.0
+"Generate report, report, data requested by the client",0.0,0.0,0.0,2.0
+Implementation of module or new functionality,0.0,0.0,0.0,2.0
+Layers don't load in the viewer,0.3333333333333333,0.5,0.4,2.0
+Missing data in a report,0.15789473684210525,0.14285714285714285,0.15,21.0
+Module or functionality training,0.0,0.0,0.0,3.0
+New field setup,0.0,0.0,0.0,2.0
+New requirement,0.708171206225681,0.7309236947791165,0.7193675889328063,249.0
+Not defined,0.5714285714285714,0.7058823529411765,0.631578947368421,85.0
+"Publishing services, layers",0.0,0.0,0.0,3.0
+Shape generation,0.0,0.0,0.0,2.0
+Slow viewfinder,0.0,0.0,0.0,1.0
+System audit,0.0,0.0,0.0,1.0
+They do not load the data correctly in the application,0.16129032258064516,0.29411764705882354,0.20833333333333334,17.0
+Unable to enter a user,1.0,0.3333333333333333,0.5,3.0
+Upload mobile application (app) to play store,0.5,1.0,0.6666666666666666,1.0
+Viewer new layer settings,0.0,0.0,0.0,3.0
+Viewer widget not working properly,0.0,0.0,0.0,2.0
+Wrong calculation in form,0.34615384615384615,0.25,0.2903225806451613,36.0
+Wrong data in Viewer,0.13333333333333333,0.2,0.16,10.0
+Wrong data in report,0.4166666666666667,0.37037037037037035,0.39215686274509803,27.0
+accuracy,0.6198083067092651,0.6198083067092651,0.6198083067092651,0.6198083067092651
+macro avg,0.24654271520943938,0.27130076088031513,0.24314639193649099,939.0
+weighted avg,0.5983708816506313,0.6198083067092651,0.6038403359098494,939.0
