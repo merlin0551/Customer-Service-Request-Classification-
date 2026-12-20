@@ -1,4 +1,5 @@
 import os
+import re
 import json
 
 import torch
@@ -20,10 +21,24 @@ BASE_DIR = os.path.dirname(
 MODEL_DIR = os.path.join(
     BASE_DIR,
     "models",
-    "best_model"
+    "best_model_corrected_27"
 )
 
+if not os.path.exists(MODEL_DIR):
+    MODEL_DIR = os.path.join(
+        BASE_DIR,
+        "models",
+        "best_model"
+    )
+
 MAX_LENGTH = 128
+
+
+def preprocess_text(text):
+    text = str(text)
+    text = re.sub(r"[\r\n\t]+", " ", text)
+    text = re.sub(r"\s+", " ", text)
+    return text.strip()
 
 
 # ============================================================
@@ -100,10 +115,12 @@ print(
 # FUNCTION: PREDICT ONE TEXT
 # ============================================================
 
-def predict_text(text):
+def predict_text(text, top_k=3):
+
+    cleaned_text = preprocess_text(text)
 
     inputs = tokenizer(
-        text,
+        cleaned_text,
         return_tensors="pt",
         truncation=True,
         padding="max_length",
@@ -126,22 +143,26 @@ def predict_text(text):
             dim=1
         )
 
-    confidence, predicted_id = torch.max(
+    top_probs, top_ids = torch.topk(
         probabilities,
+        k=min(top_k, probabilities.shape[1]),
         dim=1
     )
 
-    predicted_id = predicted_id.item()
-
-    confidence = confidence.item()
-
-    predicted_category = label_mapping[
-        str(predicted_id)
+    top_predictions = [
+        (
+            label_mapping[str(idx.item())],
+            prob.item()
+        )
+        for idx, prob in zip(top_ids[0], top_probs[0])
     ]
+
+    predicted_category, confidence = top_predictions[0]
 
     return (
         predicted_category,
-        confidence
+        confidence,
+        top_predictions
     )
 
 
@@ -162,7 +183,7 @@ text = input(
 # PREDICT
 # ============================================================
 
-predicted_category, confidence = predict_text(
+predicted_category, confidence, top_predictions = predict_text(
     text
 )
 
@@ -194,5 +215,9 @@ print(
 print(
     f"{confidence * 100:.2f}%"
 )
+
+print("\nTop-3 Predictions:")
+for rank, (cat, prob) in enumerate(top_predictions, start=1):
+    print(f"  {rank}. {cat} - {prob * 100:.2f}%")
 
 print("\n" + "=" * 60)
